@@ -19,7 +19,7 @@
 		"typescript": "^7.0.2"
 	},
 	"dependencies": {
-		"@earendil-works/pi-coding-agent": "^0.84.4",
+		"@earendil-works/pi-coding-agent": "^1.7.0",
 		"@sinclair/typebox": "^0.34.52"
 	}
 }
