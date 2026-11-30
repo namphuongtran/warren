@@ -107,7 +107,7 @@
 		"prepare": "[ -e .git ] && git config core.hooksPath scripts/hooks && git config merge.seeds-jsonl.driver 'bun scripts/merge-seeds-jsonl.ts %O %A %B' || true"
 	},
 	"devDependencies": {
-		"@axe-core/playwright": "4.14.0",
+		"@axe-core/playwright": "4.14.1",
 		"@biomejs/biome": "^2.5.15",
 		"@playwright/test": "1.65.1",
 		"@types/bun": "latest",
