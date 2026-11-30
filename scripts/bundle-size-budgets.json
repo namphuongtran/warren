@@ -22,17 +22,17 @@
 	"$comment_blocked_no_question_2026_11_28": "BOUNDED AUTO-RAISE (namphuongtran/warren#25): the next-step field that answers a blocked run with no open question. +1155 B raw js, +250 B gzip js from a laptop --update, inside every AUTO_RAISE_CAP.",
 	"totals": {
 		"raw": {
-			"js": 745965,
+			"js": 760255,
 			"css": 55892
 		},
 		"gzip": {
-			"js": 216850,
+			"js": 222917,
 			"css": 11015
 		}
 	},
 	"largest": {
 		"gzip": {
-			"js": 216850,
+			"js": 222917,
 			"css": 11015
 		}
 	}
